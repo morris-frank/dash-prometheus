@@ -29,7 +29,7 @@ src/dash_prometheus/
   metrics.py      the counter and histogram, and the dash.callback patch
   middleware.py   add_middleware(): mounts the /metrics WSGI app
 tests/            pytest; imports dash_prometheus before dash
-brand/icon/       the README icon
+icons/icon.png    the README icon
 ```
 
 ## Workflow
